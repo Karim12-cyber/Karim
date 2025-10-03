@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>RELAXORA Shop</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='shop.css'>
+    <script src='Shop.js'></script>
+</head>
+<body>
+    <header>
+        <h1>RELAXORA</h1>
+        <p>Modern Furniture</p>
+    </header>
+   <nav>
+        <a href="index.html">Home</a>
+        <a href="Shop.html">Shop</a>
+        <a href="About Us.html">About Us</a>
+        <a href="Contact.html">Contact</a>
+        <a href="cart.html">🛒 Cart (<span id="cartCount">0</span>)</a>
+    </nav>
+
+    <header class="shop-header">
+    <h1>Shop Our Collections</h1>
+    <p>Explore premium furniture made for comfort and style</p>
+  </header>
+
+  <main class="shop-content">
+    <!-- SECTION 1: Sofas -->
+    <section class="product-section">
+      <h2>Sofas</h2>
+      <div class="product-grid">
+        <div class="product-card">
+          <img src="img/moodern sofa pic.jpg" alt="Sofa" />
+          <h3>Modern Sofa</h3>
+          <p>$399.99</p>
+          <button onclick="addToCart('Modern Sofa', 399.99)">Add to Cart</button>
+        </div>
+        <div class="product-card">
+          <img src="img/empty-leather-sofa.jpg" alt="Sofa 2" />
+          <h3>Luxury Leather Sofa</h3>
+          <p>$649.99</p>
+          <button onclick="addToCart('Luxury Leather Sofa', 649.99)">Add to Cart</button>
+        </div>
+      </div>
+      <!-- View More Button -->
+  <div class="view-more-container">
+    <button class="view-more-btn" onclick="location.href='sofa.html'">View More</button>
+  </div>
+    </section>
+
+    <!-- SECTION 2: Chairs -->
+    <section class="product-section">
+      <h2>Chairs</h2>
+      <div class="product-grid">
+        <div class="product-card">
+          <img src="img/chair pic.jpg" alt="Chair" />
+          <h3>Elegant Chair</h3>
+          <p>$149.99</p>
+          <button onclick="addToCart('Elegant Chair', 149.99)">Add to Cart</button>
+        </div>
+        <div class="product-card">
+          <img src="img/arm chair pic.jpg" alt="Armchair" />
+          <h3>Comfy Armchair</h3>
+          <p>$229.99</p>
+          <button onclick="addToCart('Comfy Armchair', 229.99)">Add to Cart</button>
+        </div>
+      </div>
+      <!-- View More Button -->
+  <div class="view-more-container">
+    <button class="view-more-btn" onclick="location.href='chair.html'">View More</button>
+  </div> 
+    </section>
+
+    <!-- SECTION 3: Tables -->
+    <section class="product-section">
+      <h2>Tables</h2>
+      <div class="product-grid">
+        <div class="product-card">
+          <img src="img/table pic.jpg" alt="Table" />
+          <h3>Wooden Table</h3>
+          <p>$299.99</p>
+          <button onclick="addToCart('Wooden Table', 299.99)">Add to Cart</button>
+        </div>
+        <div class="product-card">
+          <img src="img/glass pic.jpg" alt="Glass Table" />
+          <h3>Glass Dining Table</h3>
+          <p>$449.99</p>
+          <button onclick="addToCart('Glass Dining Table', 449.99)">Add to Cart</button>
+        </div>
+      </div>
+       <!-- View More Button -->
+  <div class="view-more-container">
+    <button class="view-more-btn" onclick="location.href='table.html'">View More</button>
+  </div> 
+    </section>
+
+    <!-- SECTION 4: Lamps -->
+    <section class="product-section">
+      <h2>Lamps</h2>
+      <div class="product-grid">
+        <div class="product-card">
+          <img src="img/desk lamp pic.jpg" alt="Lamp" />
+          <h3>Desk Lamp</h3>
+          <p>$79.99</p>
+          <button onclick="addToCart('Desk Lamp', 79.99)">Add to Cart</button>
+        </div>
+        <div class="product-card">
+          <img src="img/48473.jpg" alt="Floor Lamp" />
+          <h3>Floor Lamp</h3>
+          <p>$119.99</p>
+          <button onclick="addToCart('Floor Lamp', 119.99)">Add to Cart</button>
+        </div>
+      </div>
+      <!-- View More Button -->
+  <div class="view-more-container">
+    <button class="view-more-btn" onclick="location.href='lamp.html'">View More</button>
+  </div> 
+    </section>
+
+    <!-- SECTION 5: Shelves -->
+    <section class="product-section">
+      <h2>Shelves</h2>
+      <div class="product-grid">
+        <div class="product-card">
+          <img src="img/wooden self pic.jpg" alt="Shelf" />
+          <h3>Wooden Shelf</h3>
+          <p>$199.99</p>
+          <button onclick="addToCart('Wooden Shelf', 199.99)">Add to Cart</button>
+        </div>
+        <div class="product-card">
+          <img src="img/metal pic.jpg" alt="Metal Shelf" />
+          <h3>Metal Shelf</h3>
+          <p>$169.99</p>
+          <button onclick="addToCart('Metal Shelf', 169.99)">Add to Cart</button>
+        </div>
+      </div>
+       <!-- View More Button -->
+  <div class="view-more-container">
+    <button class="view-more-btn" onclick="location.href='shelf.html'">View More</button>
+  </div> 
+    </section>
+
+    <!-- SECTION 6: Decor -->
+    <section class="product-section">
+      <h2>Decor</h2>
+      <div class="product-grid">
+        <div class="product-card">
+          <img src="img/vase pic.jpg" alt="Vase" />
+          <h3>Ceramic Vase</h3>
+          <p>$59.99</p>
+          <button onclick="addToCart('Ceramic Vase', 59.99)">Add to Cart</button>
+        </div>
+        <div class="product-card">
+          <img src="https://i.imgur.com/JkQz7nm.png" alt="Wall Art" />
+          <h3>Minimalist Wall Art</h3>
+          <p>$89.99</p>
+          <button onclick="addToCart('Wall Art', 89.99)">Add to Cart</button>
+        </div>
+      </div>
+       <!-- View More Button -->
+  <div class="view-more-container">
+    <button class="view-more-btn" onclick="location.href='shelf.html'">View More</button>
+  </div> 
+    </section>
+  </main>
+    
+     <footer>
+        <p>&copy; 2025 FURNITURE. All rights reserved.</p>
+        <p>Email: support@furniture.com | Phone: +123-456-7890</p>
+    </footer>
+</body>
+</html>        
